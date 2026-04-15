@@ -1,0 +1,15 @@
+.box{
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+}
+button{
+    color: aqua;
+    padding: 5px 10px;
+    font-size: 20px;
+    background-color: black;
+    
+}
+#msg{
+    color: red;
+}
